@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyExpenseTracker</string>
+    <string-array name="categories">
+        <item>Makanan</item>
+        <item>Transportasi</item>
+        <item>Hiburan</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
